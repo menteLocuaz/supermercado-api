@@ -1,0 +1,97 @@
+# ==========================================
+# Binarios y compilados de Go
+# ==========================================
+# Binarios generados por 'go build'
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Salidas de pruebas y cobertura
+*.test
+*.out
+cover.out
+coverage.html
+profile.out
+
+# ==========================================
+# Gestión de dependencias
+# ==========================================
+# Si no usas 'go mod vendor', ignora el directorio
+vendor/
+# go.work local para workspaces multifolder
+go.work
+go.work.sum
+
+# ==========================================
+# Entornos y secretos (Crítico con Docker)
+# ==========================================
+# Variables de entorno locales y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# ==========================================
+# Docker
+# ==========================================
+# Archivos de compose locales o de override
+docker-compose.override.yml
+compose.override.yml
+
+# Archivos de datos de volúmenes si se montan en el directorio del proyecto
+data/
+db_data/
+postgres_data/
+
+# Logs de contenedores o servicios
+*.log
+logs/
+
+# ==========================================
+# Herramientas de depuración y profiling
+# ==========================================
+# Delve (debugger)
+__debug_bin*
+
+# Pprof profiles
+*.pprof
+
+# ==========================================
+# Editores y Sistema Operativo
+# ==========================================
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Goland / IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux / Vim
+*~
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.agents/
+skills-lock.json
